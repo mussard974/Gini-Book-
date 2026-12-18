@@ -1,0 +1,11 @@
+Name of Quantlet: 'Gini-Book-'
+
+Published in: 'Machine Learning with Gini Indices: Applications with Python'
+
+Description: 'Python code accompanying the book Machine Learning with Gini Indices: Applications with Python. The examples cover Gini indices and co-Gini operators, Gini regressions for cross-sectional and panel data, Gini-PLS, Gini discriminant analysis, Gini-kNN, Gini PCA, Gini clustering, and alpha-Gini decompositions.'
+
+Keywords: 'Gini indices, machine learning, Python, Gini regression, Gini-PLS, Gini discriminant analysis, Gini-kNN, Gini PCA, Gini clustering, alpha-Gini decomposition'
+
+Author: 'Stéphane Mussard'
+
+See also: 'https://github.com/mussard974/Gini-Book-'
